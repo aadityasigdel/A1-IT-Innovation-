@@ -53,28 +53,6 @@ const faqData = [
     ],
   },
   {
-    category: "Lifetime Offer",
-    icon: "🔥",
-    items: [
-      {
-        question: "What is the Lifetime Free Domain & Hosting offer?",
-        answer: "It's a one-time payment package for a business website: Rs. 30,000 once, and we cover your domain registration and web hosting renewal for the lifetime of your website — plus free SEO, AI traffic SEO, and human traffic SEO. No yearly or monthly renewal fee, ever.",
-      },
-      {
-        question: "Is there really no renewal cost later?",
-        answer: "Correct — zero. Most agencies charge you again every year for domain and hosting renewal. We absorb that cost on our side permanently, as long as your website stays with us.",
-      },
-      {
-        question: "Who should consider this offer?",
-        answer: "Any individual or business in Nepal that needs a professional website — especially those who've delayed going online because of recurring hosting/domain costs. Your website is the face of your business; this removes the biggest cost barrier to having one.",
-      },
-      {
-        question: "How do I claim the offer?",
-        answer: "Contact us via the /contact page or call +977-9816032025. We'll confirm your requirements and get your one-time payment website with lifetime domain and hosting started.",
-      },
-    ],
-  },
-  {
     category: "Digital Marketing",
     icon: "📈",
     items: [
@@ -201,7 +179,7 @@ export default function FaqSection() {
       <Helmet>
         <title>FAQ | A1 IT Innovation Nepal — IT Services, Courses & Internship Questions Answered</title>
         <meta name="description" content="Frequently asked questions about A1 IT Innovation Nepal — offices in Damak, Kathmandu & Bhaktapur, DevOps managed services, digital marketing team in Nepal, online courses (Digital Marketing, Cybersecurity, DevOps, System Design), free IT internships, transparent pricing, and more." />
-        <meta name="keywords" content="A1 IT Innovation FAQ, IT company Nepal, DevOps managed service Nepal, digital marketing agency Nepal, digital marketing team in Nepal, free domain lifetime Nepal, free hosting lifetime Nepal, one time payment website Nepal, online courses Nepal, digital marketing course Nepal, cybersecurity course Nepal, system design course Nepal, free internship Nepal, software company Damak, IT company Kathmandu, Bhaktapur IT company, transparent IT company Nepal" />
+        <meta name="keywords" content="A1 IT Innovation FAQ, IT company Nepal, DevOps managed service Nepal, digital marketing agency Nepal, digital marketing team in Nepal, online courses Nepal, digital marketing course Nepal, cybersecurity course Nepal, system design course Nepal, free internship Nepal, software company Damak, IT company Kathmandu, Bhaktapur IT company, transparent IT company Nepal" />
         <meta property="og:title" content="FAQ | A1 IT Innovation Nepal" />
         <meta property="og:description" content="Answers to common questions about A1 IT Innovation's services, internship program, pricing, and process." />
         <meta property="og:url" content="https://www.a1itinnovation.com.np/company/faq" />

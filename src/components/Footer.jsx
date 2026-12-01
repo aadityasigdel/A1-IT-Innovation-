@@ -2,7 +2,6 @@ import logoImage from "../assets/logo.png";
 import { APPS } from "../appLinks";
 
 const servicesLinks = [
-  { href: "/offers/lifetime-website", label: "🔥 Lifetime Free Domain & Hosting Offer" },
   { href: "/services/web-dev",        label: "Web Development" },
   { href: "/services/mobile-dev",     label: "Mobile App Development" },
   { href: "/services/devops",         label: "DevOps as a Service" },

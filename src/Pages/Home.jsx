@@ -349,20 +349,6 @@ export default function Home() {
           </div>
         </section>
 
-        {/* ── LIFETIME OFFER BANNER ── */}
-        <section className="bg-amber-50 border-y border-amber-200 py-4" aria-label="Lifetime website offer">
-          <a
-            href="/offers/lifetime-website"
-            className="max-w-5xl mx-auto px-6 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-center group"
-          >
-            <span className="inline-flex items-center gap-2 text-amber-800 font-semibold">
-              🔥 Evergreen Offer: Free Lifetime Domain + Hosting + SEO — one-time Rs. 30,000, no renewal ever
-            </span>
-            <span className="text-amber-700 font-bold underline group-hover:text-amber-900 whitespace-nowrap">
-              See the offer →
-            </span>
-          </a>
-        </section>
 
         {/* ── TRUST STATS BAR ── */}
         <section className="bg-indigo-600 py-10" aria-label="Company statistics">

@@ -47,7 +47,6 @@ import { PortalHome, PortalTask } from "./Portal/Portal";
 import { isPortalHost } from "./Portal/portalHost";
 
 // Offers
-import LifetimeWebsite from "./Pages/Offers/LifetimeWebsite";
 
 // Products
 import A1Scanner from "./Pages/Products/A1Scanner/A1Scanner";
@@ -133,7 +132,7 @@ function RouteContent() {
       <Route path="/admin/internships" element={<InternshipAdmin />} />
 
       {/* Offers */}
-      <Route path="/offers/lifetime-website" element={<LifetimeWebsite />} />
+      <Route path="/offers/lifetime-website" element={<Navigate to="/" replace />} />
 
       {/* Products */}
       <Route path="/products/a1-scanner" element={<A1Scanner />} />
