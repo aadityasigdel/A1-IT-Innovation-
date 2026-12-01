@@ -8,7 +8,7 @@ const QUICK_REPLIES = [
   "Digital Marketing",
   "Free Internship",
 ];
-
+//
 function getBotReply(input) {
   const msg = input.toLowerCase().trim();
 
