@@ -14,6 +14,8 @@ const sections = [
   { id: "client-systems",     title: "Client System Access" },
   { id: "confidentiality",    title: "Confidentiality" },
   { id: "limitation",         title: "Limitation of Liability" },
+  { id: "infrastructure-renewal", title: "Infrastructure Renewal & Data Loss" },
+  { id: "development-refund", title: "Software Development & Refund Policy" },
   { id: "google-signin",      title: "Google Sign-In" },
   { id: "governing-law",      title: "Governing Law" },
   { id: "changes",            title: "Changes to These Terms" },
@@ -286,9 +288,33 @@ export default function Terms() {
             </div>
 
             {/* 12 */}
-            <div id="google-signin">
+            <div id="infrastructure-renewal">
               <h2 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
                 <span className="w-7 h-7 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">12</span>
+                Infrastructure Renewal &amp; Data Loss
+              </h2>
+              <p className="pl-9">
+                If the client is responsible for purchasing and renewing the infrastructure (server, hosting, cloud, etc.), A1 IT Innovation shall not be responsible for data loss or service interruption caused by delayed or missed renewals.
+                A1 IT Innovation shall not be liable for issues beyond its agreed responsibilities.
+              </p>
+            </div>
+
+            {/* 13 */}
+            <div id="development-refund">
+              <h2 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+                <span className="w-7 h-7 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">13</span>
+                Software Development &amp; Refund Policy
+              </h2>
+              <p className="pl-9">
+                A1 IT Innovation does not guarantee the commercial success or business performance of any developed application or software.
+                Payments made for completed development work are non-refundable solely because the application fails to attract users, generate revenue, or achieve the client's expected business results.
+              </p>
+            </div>
+
+            {/* 14 */}
+            <div id="google-signin">
+              <h2 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
+                <span className="w-7 h-7 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">14</span>
                 Google Sign-In
               </h2>
               <p className="pl-9">
@@ -297,10 +323,10 @@ export default function Terms() {
               </p>
             </div>
 
-            {/* 13 */}
+            {/* 15 */}
             <div id="governing-law">
               <h2 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
-                <span className="w-7 h-7 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">13</span>
+                <span className="w-7 h-7 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">15</span>
                 Governing Law
               </h2>
               <p className="pl-9">
@@ -310,10 +336,10 @@ export default function Terms() {
               </p>
             </div>
 
-            {/* 14 */}
+            {/* 16 */}
             <div id="changes">
               <h2 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
-                <span className="w-7 h-7 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">14</span>
+                <span className="w-7 h-7 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">16</span>
                 Changes to These Terms
               </h2>
               <p className="pl-9">
@@ -323,10 +349,10 @@ export default function Terms() {
               </p>
             </div>
 
-            {/* 15 */}
+            {/* 17 */}
             <div id="contact">
               <h2 className="text-xl font-bold text-gray-900 mb-4 flex items-center gap-2">
-                <span className="w-7 h-7 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">15</span>
+                <span className="w-7 h-7 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center text-sm font-bold flex-shrink-0">17</span>
                 Contact Us
               </h2>
               <p className="pl-9 mb-3">For any questions about these Terms &amp; Conditions, please contact us:</p>
